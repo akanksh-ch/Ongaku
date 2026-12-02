@@ -1,11 +1,13 @@
 import { useState } from "react";
-import reactLogo from "./assets/react.svg";
 import { invoke } from "@tauri-apps/api/core";
 import "./App.css";
 
 function App() {
   return <>
-    <h1>Hi</h1>
+    <div className="flex flex-col dark:bg-stone-900 dark:text-white">
+      <input type="text" placeholder="Enter url"/>
+      <button className="btn">Load audio</button>
+    </div>
   </>
 }
 
