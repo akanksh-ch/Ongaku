@@ -21,6 +21,9 @@
       "assetProtocol": {
         "enable": true,
         "scope": ["$APPCACHE/**/*", "$APPDATA/**/*"]
+      },
+      "csp": {
+        "media-src": "'self' asset: http://asset.localhost"
       }
     }
   },
